@@ -1,0 +1,25 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "Winnovative PDF Next Samples",
+  "description": "C# samples that build and run for Winnovative PDF Next, the PDF library for .NET: HTML, Word, Excel, RTF and Markdown to PDF, HTML, Office documents and PDF to Markdown, electronic invoices, digital signatures, PDF to text and to image, creating and editing PDF documents, forms, merge, split, redaction, tagging for accessibility and deployment in the cloud; one program each for Java, Python, Node.js, PHP and Go, which work with the library through the Winnovative PDF Next Self-hosted Service",
+  "folders": [
+    "quickstarts",
+    "docs-samples",
+    "service-clients"
+  ],
+  "excludeFolders": [
+    "demo/AspNetDemo/wwwroot",
+    "classic-demo/AspNetDemo/wwwroot",
+    ".github"
+  ],
+  "rules": [
+    "The namespace is Winnovative.Pdf.Next; a project references the NuGet package of its platform (Winnovative.Pdf.Next.Windows, Winnovative.Pdf.Next.Linux, Winnovative.Pdf.Next.MacOS)",
+    "Licensing.LicenseKey is static: assign it once, before the first conversion, and never make up a key",
+    "A converter object serves one conversion: create a new converter each time",
+    "Code written for Winnovative Classic (the Winnovative namespace) runs without changes on the Next engine when the project references Winnovative.HtmlToPdf.Windows, Winnovative.HtmlToPdf.Linux or Winnovative.HtmlToPdf.MacOS",
+    "In Java, Python, Node.js, PHP and Go, Winnovative PDF Next is used through the Winnovative PDF Next Self-hosted Service and the library of the language; the class names are those of the .NET library, see the service-clients folder",
+    "The packages for other languages: com.winnovative-software:winnovative-next-client (Maven), winnovative-next-client (PyPI), @winnovative/next-client (npm), winnovative/next-client (Composer), github.com/winnovative/winnovative-next-client-go/v21 (Go)",
+    "The libraries for other languages and the .NET client (Winnovative.Pdf.Next.Client) take the address of the service once, through ServiceConnection; the license key is given to the service and does not appear in code",
+    "This library has the code that runs; the rules of the API, the migration guidance and the skills for coding assistants are in https://github.com/winnovative/winnovative-agent-skills"
+  ]
+}

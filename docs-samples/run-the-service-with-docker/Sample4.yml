@@ -1,0 +1,10 @@
+services:
+  winnovative:
+    image: winnovative/winnovative-next-service:21.1.0
+    environment:
+      WINNOVATIVE_LICENSE_KEY: your-license-key
+
+  app:
+    build: .
+    depends_on:
+      - winnovative

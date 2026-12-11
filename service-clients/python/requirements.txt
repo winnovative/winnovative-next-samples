@@ -1,0 +1,1 @@
+winnovative-next-client>=21.1.0

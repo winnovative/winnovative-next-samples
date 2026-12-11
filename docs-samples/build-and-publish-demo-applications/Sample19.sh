@@ -1,0 +1,1 @@
+dotnet build -c Release Winnovative_Next_AspNetDemo_MultiPlatform_net10.0.csproj

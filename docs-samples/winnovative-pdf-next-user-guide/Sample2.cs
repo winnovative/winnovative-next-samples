@@ -1,0 +1,8 @@
+// create the converter object in your code where you want to run conversion
+HtmlToPdfConverter converter = new HtmlToPdfConverter();
+
+// convert an HTML string to a memory buffer
+byte[] htmlToPdfBuffer = converter.ConvertHtml("<b>Hello World</b> from Winnovative !", null);
+
+// write the data from the memory buffer to a PDF file
+System.IO.File.WriteAllBytes("HtmlToMemory.pdf", htmlToPdfBuffer);

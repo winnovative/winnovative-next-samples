@@ -1,0 +1,64 @@
+using System.ComponentModel.DataAnnotations;
+using Microsoft.AspNetCore.Mvc;
+using Winnovative_Next_AspNetDemo.Models;
+using Winnovative_Next_AspNetDemo.Models.HTML_to_Image;
+
+// Use Winnovative Namespace
+using Winnovative.Pdf.Next;
+
+namespace Winnovative_Next_AspNetDemo.Controllers.HTML_to_Image
+{
+    public class Select_HTML_Elements_to_Exclude_from_ImageController : Controller
+    {
+        [HttpPost]
+        public ActionResult ConvertHtmlToImage(Select_HTML_Elements_to_Exclude_from_Image_ViewModel model)
+        {
+            if (!ModelState.IsValid)
+            {
+                var errorMessage = ModelStateHelper.GetModelErrors(ModelState);
+                throw new ValidationException(errorMessage);
+            }
+
+            // Set the license key received after purchase to use the library in licensed mode; leave it commented for demo mode
+            // Licensing.LicenseKey = "your-license-key";
+
+            // Create a HTML to Image converter object with default settings
+            HtmlToImageConverter htmlToImageConverter = new HtmlToImageConverter();
+
+            bool enableExcludedElementsSelector = model.EnableExcludedElementsSelector;
+            if (enableExcludedElementsSelector)
+            {
+                // The CSS selector used to identify the elements to exclude from conversion to image
+                htmlToImageConverter.ExcludedElementsSelector = model.ExcludedElementsSelector;
+
+                // Specify whether elements that are not matched by ExcludedElementsSelector
+                // should be completely removed from the layout rather than just hidden
+                htmlToImageConverter.RemoveExcludedElements = model.RemoveExcludedElements;
+            }
+
+            byte[] outImageBuffer = null;
+
+            if (model.HtmlPageSource == "Html")
+            {
+                string htmlWithForm = model.HtmlString;
+                string baseUrl = model.BaseUrl;
+
+                // Convert a HTML string to a PNG image
+                outImageBuffer = htmlToImageConverter.ConvertHtml(htmlWithForm ?? string.Empty, baseUrl, ImageType.Png);
+            }
+            else
+            {
+                string url = model.Url;
+
+                // Convert the HTML page to a PNG image
+                outImageBuffer = htmlToImageConverter.ConvertUrl(url, ImageType.Png);
+            }
+
+            // Send the image file to browser
+            FileResult fileResult = new FileContentResult(outImageBuffer, "image/png");
+            fileResult.FileDownloadName = "Select_HTML_Elements_to_Exclude_from_Image.png";
+
+            return fileResult;
+        }
+    }
+}

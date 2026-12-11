@@ -1,0 +1,17 @@
+bin/
+obj/
+publish/
+.vs/
+*.user
+*.suo
+.DS_Store
+Thumbs.db
+
+# service-clients
+output/
+node_modules/
+vendor/
+venv/
+.venv/
+__pycache__/
+target/

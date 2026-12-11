@@ -1,0 +1,11 @@
+# Auto Create Hierarchical Bookmarks
+
+Winnovative HTML to PDF Converter can be configured to automatically create a hierarchy of bookmarks in PDF document based on H1 to H6 head tags found in HTML document by simply turning on the `PdfDocumentOptions.GenerateDocumentOutline` option. An object of `PdfDocumentOptions` type is exposed by the `HtmlToPdfConverter.PdfDocumentOptions` property.
+
+Source topic: https://www.winnovative-software.com/help/winnovative-pdf-next-dotnet/html/auto-create-hierarchical-bookmarks.htm
+
+| File | Section | Lines |
+| --- | --- | --- |
+| `Sample1.html` | Custom Bookmarks Using the data-heading Attribute | 46 |
+| `Sample2.cs` | Bookmarks from CSS Selectors | 2 |
+| `Sample3.cs` | Code Sample - Auto Create Hierarchical Bookmarks | 113 |

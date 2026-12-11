@@ -1,0 +1,5 @@
+{
+    "require": {
+        "winnovative/next-client": "^21.1"
+    }
+}

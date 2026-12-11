@@ -1,0 +1,1 @@
+htmlToPdfConverter.PdfViewerPreferences.PrintScaling = ViewerPrintScaling.None;
