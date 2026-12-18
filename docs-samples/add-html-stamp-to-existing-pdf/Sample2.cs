@@ -1,2 +1,4 @@
-// Save the document to a memory buffer
-byte[] pdfBytes = pdfEditor.Save();
+string outputPath = Path.Combine(outputDir, "ModifiedDocument.pdf");
+
+// Save the document to disk
+pdfEditor.SaveToFile(outputPath);

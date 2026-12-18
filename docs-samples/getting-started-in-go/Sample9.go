@@ -1,3 +1,4 @@
-pdf, err := os.ReadFile("merged.pdf")
-text, err := winnovativenext.NewPdfToTextConverter().ConvertToText(pdf)
-markdown, err := winnovativenext.NewPdfToMarkdownConverter().ConvertToMarkdown(pdf)
+merge := winnovativenext.NewPdfMerge()
+merge.AddPdfFromFile("page.pdf", "")
+merge.AddPdfFromFile("contract.pdf", "")
+err := merge.SaveToFile("merged.pdf")

@@ -1,2 +1,4 @@
-ServiceConnection::setDefault(
-    new ServiceConnection($address, $apiKey, 600, true));
+$tagger = PdfTagger::fromFile('report.pdf');
+$tagger->language = 'en-US';
+$tagger->autoTag();
+$tagger->saveToFile('report-tagged.pdf');

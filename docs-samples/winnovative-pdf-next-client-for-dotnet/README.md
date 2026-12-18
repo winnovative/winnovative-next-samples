@@ -8,3 +8,5 @@ Source topic: https://www.winnovative-software.com/help/winnovative-pdf-next-dot
 | --- | --- | --- |
 | `Sample1.sh` | Use the Client | 1 |
 | `Sample2.cs` | Use the Client | 16 |
+| `Sample3.cs` | Convert a Page That Lives on Your Computer | 2 |
+| `Sample4.cs` | Optimize, Archive and Inspect PDF Documents | 3 |

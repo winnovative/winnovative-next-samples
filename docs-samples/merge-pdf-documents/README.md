@@ -9,4 +9,5 @@ Source topic: https://www.winnovative-software.com/help/winnovative-pdf-next-dot
 | `Sample1.cs` | Add Documents and Pages | 12 |
 | `Sample2.cs` | Form Fields and Bookmarks | 4 |
 | `Sample3.cs` | Properties of the Merged Document | 7 |
-| `Sample4.cs` | Code Sample - Merge PDF Documents | 222 |
+| `Sample4.cs` | Keep the Properties and the Attached Files of the Merged Documents | 12 |
+| `Sample5.cs` | Code Sample - Merge PDF Documents | 222 |

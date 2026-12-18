@@ -16,10 +16,13 @@ use Winnovative\Next\Client\PdfDocument;
 use Winnovative\Next\Client\PdfEditor;
 use Winnovative\Next\Client\PdfFontManager;
 use Winnovative\Next\Client\PdfMerge;
+use Winnovative\Next\Client\PdfOptimizer;
 use Winnovative\Next\Client\PdfPageOrientation;
 use Winnovative\Next\Client\PdfPageSize;
 use Winnovative\Next\Client\PdfRedactor;
 use Winnovative\Next\Client\PdfSplit;
+use Winnovative\Next\Client\PdfStandard;
+use Winnovative\Next\Client\PdfStandardConverter;
 use Winnovative\Next\Client\PdfStandardFont;
 use Winnovative\Next\Client\PdfTagger;
 use Winnovative\Next\Client\PdfTextElement;
@@ -128,6 +131,19 @@ $tagger->language = 'en-US';
 $tagger->autoTag();
 $tagger->saveToFile('output/created-tagged.pdf');
 echo 'Tagged PDF: output/created-tagged.pdf', "\n";
+
+// reduce the size of a PDF
+$optimizer = new PdfOptimizer();
+$optimizer->optimizeFileToFile('output/merged.pdf', 'output/merged-small.pdf');
+$saved = $optimizer->result->originalSize - $optimizer->result->optimizedSize;
+echo 'Smaller PDF: output/merged-small.pdf; bytes saved:', ' ', $saved, "\n";
+
+// convert a PDF to PDF/A
+$archiver = new PdfStandardConverter();
+$archiver->pdfStandard = PdfStandard::PdfA2b;
+$archiver->convertFileToFile('output/created.pdf', 'output/created-archive.pdf');
+$issues = $archiver->result->remainingIssues;
+echo 'PDF/A: output/created-archive.pdf; issues left:', ' ', count($issues), "\n";
 
 // the timeout of a request and a busy service
 // every method returns when the service has answered; a longer timeout, in seconds,

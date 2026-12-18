@@ -14,8 +14,8 @@
 
   <ItemGroup>
     <!-- One application for two platforms: add the package of each platform you target -->
-    <PackageReference Include="Winnovative.Pdf.Next.Windows.Arm64" Version="21.1.0" />
-    <PackageReference Include="Winnovative.Pdf.Next.Linux.Arm64" Version="21.1.0" />
+    <PackageReference Include="Winnovative.Pdf.Next.Windows.Arm64" Version="21.4.1" />
+    <PackageReference Include="Winnovative.Pdf.Next.Linux.Arm64" Version="21.4.1" />
   </ItemGroup>
 
   <Import Project="Sdk.targets" Sdk="Microsoft.NET.Sdk.Web" />

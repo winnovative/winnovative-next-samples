@@ -1,6 +1,6 @@
 # The demo applications of Winnovative PDF Next
 
-This folder holds the two demo applications of the download package `Winnovative-Next-v21.1.0.zip`, with the layout they have there. Each application has one set of sources and, in the same folder, a project file for every platform and for each of .NET 10 and .NET 8. A project builds into its own `obj` and `bin` subfolders, so several of them can be built next to each other.
+This folder holds the two demo applications of the download package `Winnovative-Next-v21.4.1.zip`, with the layout they have there. Each application has one set of sources and, in the same folder, a project file for every platform and for each of .NET 10 and .NET 8. A project builds into its own `obj` and `bin` subfolders, so several of them can be built next to each other.
 
 | Project name contains | NuGet package | Where it runs |
 |---|---|---|
@@ -16,7 +16,7 @@ The name of a project ends in `_net10.0` or `_net8.0`, for example `Winnovative_
 This is the ASP.NET Core MVC application you can try at [winnovative-software.com](https://www.winnovative-software.com/winnovative-pdf-next-aspnet-demo/). The C# code of each demo page is in a controller under `Controllers/`:
 
 - HTML to PDF, with electronic invoices and digital signatures, HTML to Image and HTML to Markdown
-- PDF Creator, and PDF Editor with forms, page operations, merge and split
+- PDF Creator, and PDF Editor with forms, page operations, merge and split, the signatures found in a document, PDF to PDF/A conversion and smaller PDF files
 - Word, Excel, RTF and Markdown to PDF, and Word, Excel and RTF to Markdown
 - Redact PDF and Tag PDF
 - PDF to Text, PDF to Markdown, Find Text, PDF to Image and Extract PDF Images

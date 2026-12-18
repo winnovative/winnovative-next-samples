@@ -1,5 +1,4 @@
-with open("report.pdf", "rb") as file:
-    tagger = PdfTagger(file.read())
-tagger.language = "en-US"
-tagger.auto_tag()
-tagger.save_to_file("report-tagged.pdf")
+with open("merged.pdf", "rb") as file:
+    pdf = file.read()
+text = PdfToTextConverter().convert_to_text(pdf)
+markdown = PdfToMarkdownConverter().convert_to_markdown(pdf)

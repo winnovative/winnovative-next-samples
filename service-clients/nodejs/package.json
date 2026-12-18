@@ -3,6 +3,6 @@
   "private": true,
   "type": "module",
   "dependencies": {
-    "@winnovative/next-client": "^21.1.0"
+    "@winnovative/next-client": "^21.4.1"
   }
 }

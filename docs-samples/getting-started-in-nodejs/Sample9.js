@@ -1,4 +1,3 @@
-const tagger = new PdfTagger("report.pdf");
-tagger.language = "en-US";
-await tagger.autoTag();
-await tagger.saveToFile("report-tagged.pdf");
+const pdf = await readFile("merged.pdf");
+const text = await new PdfToTextConverter().convertToText(pdf);
+const markdown = await new PdfToMarkdownConverter().convertToMarkdown(pdf);

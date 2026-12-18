@@ -23,13 +23,15 @@ A program goes through the main operations of Winnovative PDF Next in order. Eac
 11. the pages of a PDF document as images
 12. a text redacted in a PDF document
 13. a PDF document tagged for accessibility
-14. conversions started asynchronously (with a deadline in Go, with the timeout of the request in PHP)
-15. the error raised for a document that is not a PDF
+14. a PDF document made smaller
+15. a PDF document brought to PDF/A
+16. conversions started asynchronously (with a deadline in Go, with the timeout of the request in PHP)
+17. the error raised for a document that is not a PDF
 
 ## Step 1: the service
 
 ```bash
-docker run -d --name winnovative -p 127.0.0.1:8460:8460 winnovative/winnovative-next-service:21.1.0
+docker run -d --name winnovative -p 127.0.0.1:8460:8460 winnovative/winnovative-next-service:21.4.1
 curl http://127.0.0.1:8460/version
 ```
 

@@ -24,7 +24,7 @@
 
   <ItemGroup>
     <!-- Windows x64 + Linux x64 -->
-    <PackageReference Include="Winnovative.Pdf.Next" Version="21.1.0" />
+    <PackageReference Include="Winnovative.Pdf.Next" Version="21.4.1" />
   </ItemGroup>
 
   <Import Project="Sdk.targets" Sdk="Microsoft.NET.Sdk" />

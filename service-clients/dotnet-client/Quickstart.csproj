@@ -8,7 +8,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="Winnovative.Pdf.Next.Client" Version="21.1.0" />
+    <PackageReference Include="Winnovative.Pdf.Next.Client" Version="21.4.1" />
   </ItemGroup>
 
 </Project>

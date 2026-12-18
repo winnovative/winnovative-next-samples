@@ -1,5 +1,7 @@
 using PdfRedactor pdfRedactor = new PdfRedactor(inputPdfBytes, password);
-pdfRedactor.RedactText("Jane Smith", false, true);
-pdfRedactor.RedactPersonalData(PdfPersonalDataTypes.All);
-// The document with the redaction marks, to review before the content is removed
-byte[] markedPdf = pdfRedactor.SaveRedactionMarks();
+
+List<PdfTextMatch> names = await pdfRedactor.FindTextAsync("Jane Smith", false, true, cancellationToken);
+List<PdfTextMatch> cards = await pdfRedactor.FindPersonalDataAsync(PdfPersonalDataTypes.PaymentCardNumber, cancellationToken);
+
+foreach (PdfTextMatch match in names)
+    pdfRedactor.AddRedaction(match);

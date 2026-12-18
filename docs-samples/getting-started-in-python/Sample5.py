@@ -1,2 +1,2 @@
-converter = HtmlToMarkdownConverter()
-markdown = converter.convert_url("https://www.winnovative-software.com")
+converter = WordToPdfConverter()
+converter.convert_to_pdf_file("contract.docx", "contract.pdf")

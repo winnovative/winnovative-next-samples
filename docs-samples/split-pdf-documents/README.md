@@ -8,4 +8,5 @@ Source topic: https://www.winnovative-software.com/help/winnovative-pdf-next-dot
 | --- | --- | --- |
 | `Sample1.cs` | Extract and Remove Pages | 9 |
 | `Sample2.cs` | Split in Several Documents | 5 |
-| `Sample3.cs` | Code Sample - Split PDF Documents | 212 |
+| `Sample3.cs` | Split in Several Documents | 1 |
+| `Sample4.cs` | Code Sample - Split PDF Documents | 212 |

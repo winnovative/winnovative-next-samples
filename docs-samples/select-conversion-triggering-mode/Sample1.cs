@@ -1,4 +1,4 @@
-htmlToPdfConverter.ScriptToExecuteAfterLoad =
-    "await new Promise(resolve => setTimeout(resolve, 2000));" +
-    "document.body.insertAdjacentHTML('beforeend', '<p>Added by the script executed after load</p>');";
-htmlToPdfConverter.WaitForAfterLoadScript = true;
+// Create the PDF converter
+HtmlToPdfConverter htmlToPdfConverter = new HtmlToPdfConverter();
+// Set the triggering mode
+htmlToPdfConverter.TriggeringMode = TriggeringMode.Auto;

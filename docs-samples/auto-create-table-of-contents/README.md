@@ -12,6 +12,7 @@ Source topic: https://www.winnovative-software.com/help/winnovative-pdf-next-dot
 | `Sample4.cs` | Table Title | 2 |
 | `Sample5.cs` | Inline Table of Contents | 2 |
 | `Sample6.html` | Inline Table of Contents | 1 |
-| `Sample7.cs` | Table of Contents Style | 147 |
-| `Sample8.cs` | Count the Start Pages and the Page Numbers Font | 3 |
-| `Sample9.cs` | Code Sample - Auto Create Table of Contents | 268 |
+| `Sample7.cs` | Table of Contents Mode | 1 |
+| `Sample8.cs` | Table of Contents Style | 147 |
+| `Sample9.cs` | Count the Start Pages and the Page Numbers Font | 3 |
+| `Sample10.cs` | Code Sample - Auto Create Table of Contents | 268 |

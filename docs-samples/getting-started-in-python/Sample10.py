@@ -1,2 +1,5 @@
-converter = HtmlToPdfConverter()
-pdf = await converter.convert_html_async("<h1>Hello World</h1>")
+with open("report.pdf", "rb") as file:
+    tagger = PdfTagger(file.read())
+tagger.language = "en-US"
+tagger.auto_tag()
+tagger.save_to_file("report-tagged.pdf")

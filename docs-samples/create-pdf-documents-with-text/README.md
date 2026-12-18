@@ -13,6 +13,7 @@ Source topic: https://www.winnovative-software.com/help/winnovative-pdf-next-dot
 | `Sample5.cs` | Render the Text Element | 4 |
 | `Sample6.cs` | Continue Rendering on the Next Page | 22 |
 | `Sample7.cs` | Text Direction | 18 |
-| `Sample8.cs` | Line Spacing, Rendered Pages and Page Numbers | 22 |
+| `Sample8.cs` | Line Spacing, Rendered Pages and Page Numbers | 30 |
 | `Sample9.cs` | Font Embedding | 3 |
-| `Sample10.cs` | Code Sample - Create PDF Documents with Text Elements | 345 |
+| `Sample10.cs` | Check that a Font Has the Characters of a Text | 10 |
+| `Sample11.cs` | Code Sample - Create PDF Documents with Text Elements | 345 |

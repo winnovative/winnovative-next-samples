@@ -1,2 +1,2 @@
-const converter = new HtmlToMarkdownConverter();
-const markdown = await converter.convertUrl("https://www.winnovative-software.com");
+const converter = new WordToPdfConverter();
+await converter.convertToPdfFile("contract.docx", "contract.pdf");

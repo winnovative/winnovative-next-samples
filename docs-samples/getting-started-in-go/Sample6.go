@@ -1,2 +1,2 @@
-converter := winnovativenext.NewHtmlToMarkdownConverter()
-markdown, err := converter.ConvertUrl("https://www.winnovative-software.com")
+converter := winnovativenext.NewWordToPdfConverter()
+err := converter.ConvertFileToPdfFile("contract.docx", "contract.pdf")

@@ -6,6 +6,9 @@ Source topic: https://www.winnovative-software.com/help/winnovative-pdf-next-dot
 
 | File | Section | Lines |
 | --- | --- | --- |
-| `Sample1.cs` | Script Executed after Load | 4 |
-| `Sample2.cs` | Code Sample - Select Conversion Triggering Mode | 124 |
-| `Sample3.html` | HTML Code with Manual Triggering | 54 |
+| `Sample1.cs` |  | 4 |
+| `Sample2.cs` |  | 4 |
+| `Sample3.cs` |  | 4 |
+| `Sample4.cs` | Script Executed after Load | 4 |
+| `Sample5.cs` | Code Sample - Select Conversion Triggering Mode | 124 |
+| `Sample6.html` | HTML Code with Manual Triggering | 54 |

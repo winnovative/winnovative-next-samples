@@ -1,5 +1,5 @@
-ctx, cancel := context.WithTimeout(context.Background(), 30*time.Second)
-defer cancel()
-
-converter := winnovativenext.NewHtmlToPdfConverter()
-pdf, err := converter.ConvertHtmlContext(ctx, "<h1>Hello World</h1>", "")
+tagger, err := winnovativenext.NewPdfTaggerFromFile("report.pdf", "")
+defer tagger.Dispose()
+tagger.Language = "en-US"
+err = tagger.AutoTag()
+err = tagger.SaveToFile("report-tagged.pdf")

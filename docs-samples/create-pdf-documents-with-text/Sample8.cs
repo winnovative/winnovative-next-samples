@@ -20,3 +20,11 @@ footerTemplate.AddText(new PdfTextElement("Page {page_number} of {total_pages}",
     PageNumberOffset = 0,
     TotalPagesOffset = 0
 });
+
+// A text typed by a user is written exactly as given, without replacing the placeholders
+pdfDocument.AddText(new PdfTextElement(userComment, bodyFont)
+{
+    X = 0,
+    Y = crtYPos,
+    ReplacePagePlaceholders = false
+});

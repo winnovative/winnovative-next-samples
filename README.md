@@ -15,13 +15,13 @@
 
 | Folder | Content | Start with |
 |---|---|---|
-| [`quickstarts/`](quickstarts) | 34 short C# samples. Each one shows a single feature and all of them are built by one .NET 10 console project for each platform | `dotnet run --project Quickstarts_<Platform>.csproj -- <SampleName>` |
-| [`docs-samples/`](docs-samples) | The 728 code samples of 131 documentation topics, unchanged, one file per sample in its own language (C#, Java, Python, JavaScript, PHP, Go, shell, PowerShell, Dockerfile, HTML, XML, YAML, JSON). Every folder links back to its topic | Copy the file you need; the topic explains it |
+| [`quickstarts/`](quickstarts) | 39 short C# samples. Each one shows a single feature and all of them are built by one .NET 10 console project for each platform | `dotnet run --project Quickstarts_<Platform>.csproj -- <SampleName>` |
+| [`docs-samples/`](docs-samples) | The 779 code samples of 139 documentation topics, unchanged, one file per sample in its own language (C#, Java, Python, JavaScript, PHP, Go, shell, PowerShell, Dockerfile, HTML, XML, YAML, JSON). Every folder links back to its topic | Copy the file you need; the topic explains it |
 | [`demo/`](demo) | The two demo applications of the download package: the ASP.NET Core demo that is online at [winnovative-software.com](https://www.winnovative-software.com/winnovative-pdf-next-aspnet-demo/), with the code behind each of its pages, and the console demo. Every platform has its own project file over the same sources | Open the solution of your platform and run |
 | [`classic-demo/`](classic-demo) | The demo application of Winnovative HTML to PDF Converter Classic on the Next engine. The code is the Classic one, in the `Winnovative` namespace, and the projects reference the `Winnovative.HtmlToPdf.<Platform>` packages. It shows what an existing Classic application produces after the package reference is replaced | [`classic-demo/README.md`](classic-demo/README.md) |
-| [`service-clients/`](service-clients) | A program in Java, in Python, in Node.js, in PHP and in Go, and one for the .NET client. Each program goes through fifteen operations: HTML, Word and Markdown to PDF, HTML to Markdown and to image, then creating, editing, merging, splitting, redacting and tagging PDF documents. These languages reach the engine through the Winnovative PDF Next Self-hosted Service | [`service-clients/README.md`](service-clients/README.md) |
+| [`service-clients/`](service-clients) | A program in Java, in Python, in Node.js, in PHP and in Go, and one for the .NET client. Each program goes through seventeen operations: HTML, Word and Markdown to PDF, HTML to Markdown and to image, then creating, editing, merging, splitting, redacting and tagging PDF documents, making a PDF smaller and bringing it to PDF/A. These languages reach the engine through the Winnovative PDF Next Self-hosted Service | [`service-clients/README.md`](service-clients/README.md) |
 
-The C# code is written for the `Winnovative.Pdf.Next` namespace, version 21.1. The quickstarts take the license key from the `WINNOVATIVE_LICENSE_KEY` environment variable. When the variable is not set the library works in demo mode and marks the documents it creates. In the other languages the license key belongs to the service, so the programs have no key at all.
+The C# code is written for the `Winnovative.Pdf.Next` namespace, version 21.4. The quickstarts take the license key from the `WINNOVATIVE_LICENSE_KEY` environment variable. When the variable is not set the library works in demo mode and marks the documents it creates. In the other languages the license key belongs to the service, so the programs have no key at all.
 
 ## Run your first quickstart
 
@@ -77,13 +77,18 @@ How the folder is organized:
 | [`PdfRedactor.Redact`](quickstarts/Samples/PdfRedactor.Redact.cs) | Removes a name, the email addresses, the phone numbers and the IBANs from a PDF for good |
 | [`PdfTagger.AutoTag`](quickstarts/Samples/PdfTagger.AutoTag.cs) | Adds accessibility tags to a PDF that has none, saves it as PDF/UA-1 and reports what was tagged |
 | [`TaggedPdfToMarkdown`](quickstarts/Samples/TaggedPdfToMarkdown.cs) | Converts a tagged PDF to Markdown from the structure of the document. The sample report is tagged first |
+| [`PdfOptimizer`](quickstarts/Samples/PdfOptimizer.cs) | Shrinks a PDF and reports its size before and after |
+| [`PdfStandardConverter`](quickstarts/Samples/PdfStandardConverter.cs) | Brings an existing PDF to PDF/A-2b and reports the issues left |
+| [`PdfEditor.ReadDetails`](quickstarts/Samples/PdfEditor.ReadDetails.cs) | Reads the signatures, the attached files and the annotations a PDF has |
+| [`PdfRedactor.TextLines`](quickstarts/Samples/PdfRedactor.TextLines.cs) | Reads the text lines of a page together with their positions |
+| [`PdfProcessor.Printers`](quickstarts/Samples/PdfProcessor.Printers.cs) | Lists the system printers and the abilities of the default one; nothing is printed |
 
 ## Other languages: Java, Python, Node.js, PHP, Go
 
 Winnovative PDF Next is loaded as a library only by .NET applications. A Java, Python, Node.js, PHP or Go application works with the same engine in another way: it calls the [Winnovative PDF Next Self-hosted Service](https://www.winnovative-software.com/winnovative-pdf-next-service) through the library of its language. You start the service yourself, on your own machines, as a Docker container or as a program installed on Windows, Linux or macOS. The classes of these libraries have the names, the options and the results of the .NET classes.
 
 ```bash
-docker run -d --name winnovative -p 127.0.0.1:8460:8460 winnovative/winnovative-next-service:21.1.0
+docker run -d --name winnovative -p 127.0.0.1:8460:8460 winnovative/winnovative-next-service:21.4.1
 cd winnovative-next-samples/service-clients/python
 pip install -r requirements.txt
 python quickstart.py
@@ -140,9 +145,9 @@ A solution contains four projects of its platform: the quickstarts, the ASP.NET 
 | [Add HTML as Image to Existing PDF](docs-samples/add-html-as-image-to-existing-pdf) | 2 |
 | [Add HTML in Header and Footer Using Browser Mode](docs-samples/html-header-and-footer-in-browser-mode) | 3 |
 | [Add HTML in Header and Footer with Page Numbers](docs-samples/html-header-and-footer-with-page-numbers) | 5 |
-| [Add HTML Stamp with Page Numbering to Existing PDF](docs-samples/add-html-stamp-to-existing-pdf) | 7 |
-| [Add HTML Stamp with Page Numbering to Generated PDF](docs-samples/add-html-stamp-to-generated-pdf) | 3 |
-| [Add HTML to Existing PDF](docs-samples/add-html-to-existing-pdf) | 3 |
+| [Add HTML Stamp with Page Numbering to Existing PDF](docs-samples/add-html-stamp-to-existing-pdf) | 8 |
+| [Add HTML Stamp with Page Numbering to Generated PDF](docs-samples/add-html-stamp-to-generated-pdf) | 4 |
+| [Add HTML to Existing PDF](docs-samples/add-html-to-existing-pdf) | 4 |
 | [Add HTTP Headers to HTML Page Request](docs-samples/add-http-headers-to-html-page-request) | 1 |
 | [Add Images to Existing PDF](docs-samples/add-images-to-existing-pdf) | 1 |
 | [Add Link Annotations to Existing PDF](docs-samples/add-link-annotations-to-existing-pdf) | 2 |
@@ -158,13 +163,14 @@ A solution contains four projects of its platform: the quickstarts, the ASP.NET 
 | [Add, Insert, Move, Rotate and Remove PDF Pages](docs-samples/add-insert-move-rotate-and-remove-pdf-pages) | 5 |
 | [Apply Redaction Annotations in PDF](docs-samples/apply-redaction-annotations-in-pdf) | 3 |
 | [Auto Create Hierarchical Bookmarks](docs-samples/auto-create-hierarchical-bookmarks) | 3 |
-| [Auto Create Table of Contents](docs-samples/auto-create-table-of-contents) | 9 |
+| [Auto Create Table of Contents](docs-samples/auto-create-table-of-contents) | 10 |
 | [Auto Tag PDF for Accessibility](docs-samples/auto-tag-pdf-for-accessibility) | 5 |
 | [Avoid Page Breaks Inside HTML Elements Using CSS](docs-samples/avoid-page-break-inside-elements-uising-css) | 2 |
 | [Build and Publish Demo Applications](docs-samples/build-and-publish-demo-applications) | 33 |
 | [Convert a HTML Page to PDF in Same Session](docs-samples/convert-html-page-to-pdf-in-same-session) | 2 |
 | [Convert Excel XLSX to Markdown](docs-samples/convert-excel-xlsx-to-markdown) | 9 |
 | [Convert Excel XLSX to PDF](docs-samples/convert-excel-xlsx-to-pdf) | 26 |
+| [Convert Existing PDF to PDF/A](docs-samples/convert-pdf-to-pdfa) | 3 |
 | [Convert HTML Pages with Authentication](docs-samples/convert-html-pages-with-authentication) | 2 |
 | [Convert HTML through a Proxy Server](docs-samples/convert-html-through-proxy-server) | 1 |
 | [Convert HTML to Markdown](docs-samples/convert-html-to-markdown) | 8 |
@@ -189,17 +195,17 @@ A solution contains four projects of its platform: the quickstarts, the ASP.NET 
 | [Convert Word to PDF with Outline, Open Action and Attachments](docs-samples/convert-word-to-pdf-with-outline-open-action-and-attachments) | 5 |
 | [Create Electronic Invoices from Word](docs-samples/create-electronic-invoices-from-word) | 1 |
 | [Create Factur-X, ZUGFeRD and XRechnung Electronic Invoices](docs-samples/create-electronic-invoice-pdf) | 1 |
-| [Create PDF Documents](docs-samples/create-pdf-documents) | 11 |
+| [Create PDF Documents](docs-samples/create-pdf-documents) | 12 |
 | [Create PDF Documents with File Attachments](docs-samples/create-pdf-documents-with-file-attachments) | 4 |
 | [Create PDF Documents with Gradient Fills](docs-samples/create-pdf-documents-with-gradient-fills) | 3 |
 | [Create PDF Documents with HTML as Image](docs-samples/create-pdf-documents-with-html-as-image) | 4 |
-| [Create PDF Documents with HTML Content](docs-samples/create-pdf-documents-with-html-content) | 5 |
+| [Create PDF Documents with HTML Content](docs-samples/create-pdf-documents-with-html-content) | 6 |
 | [Create PDF Documents with Images](docs-samples/create-pdf-documents-with-images) | 5 |
 | [Create PDF Documents with Link Annotations](docs-samples/create-pdf-documents-with-link-annotations) | 3 |
 | [Create PDF Documents with Pages of Other PDF Documents](docs-samples/create-pdf-documents-with-pdf-pages) | 2 |
 | [Create PDF Documents with Polylines, Polygons and Paths](docs-samples/create-pdf-documents-with-paths-and-polygons) | 2 |
 | [Create PDF Documents with Shapes](docs-samples/create-pdf-documents-with-shapes) | 2 |
-| [Create PDF Documents with Text](docs-samples/create-pdf-documents-with-text) | 10 |
+| [Create PDF Documents with Text](docs-samples/create-pdf-documents-with-text) | 11 |
 | [Create PDF Documents with Text Annotations](docs-samples/create-pdf-documents-with-text-annotations) | 3 |
 | [Create PDF Forms from Code](docs-samples/create-pdf-forms-from-code) | 3 |
 | [Create PDF Forms from HTML Forms](docs-samples/create-pdf-forms-from-html-forms) | 2 |
@@ -208,14 +214,15 @@ A solution contains four projects of its platform: the quickstarts, the ASP.NET 
 | [Digitally Sign Existing PDF](docs-samples/digitally-sign-existing-pdf) | 3 |
 | [Extract Images from PDF](docs-samples/extract-images-from-pdf) | 24 |
 | [Fill, Flatten and Edit PDF Forms](docs-samples/fill-flatten-and-edit-pdf-forms) | 4 |
+| [Get the Text Lines and Words of PDF Pages with Their Positions](docs-samples/get-text-lines-and-words-from-pdf) | 3 |
 | [Getting Started with Winnovative PDF Next for .NET on Linux](docs-samples/getting-started-on-linux) | 9 |
 | [Getting Started with Winnovative PDF Next for .NET on macOS](docs-samples/getting-started-on-macos) | 5 |
 | [Getting Started with Winnovative PDF Next for .NET on Windows](docs-samples/getting-started-on-windows) | 5 |
-| [Getting Started with Winnovative PDF Next in Go](docs-samples/getting-started-in-go) | 12 |
-| [Getting Started with Winnovative PDF Next in Java](docs-samples/getting-started-in-java) | 12 |
-| [Getting Started with Winnovative PDF Next in Node.js](docs-samples/getting-started-in-nodejs) | 11 |
-| [Getting Started with Winnovative PDF Next in PHP](docs-samples/getting-started-in-php) | 11 |
-| [Getting Started with Winnovative PDF Next in Python](docs-samples/getting-started-in-python) | 11 |
+| [Getting Started with Winnovative PDF Next in Go](docs-samples/getting-started-in-go) | 14 |
+| [Getting Started with Winnovative PDF Next in Java](docs-samples/getting-started-in-java) | 14 |
+| [Getting Started with Winnovative PDF Next in Node.js](docs-samples/getting-started-in-nodejs) | 13 |
+| [Getting Started with Winnovative PDF Next in PHP](docs-samples/getting-started-in-php) | 13 |
+| [Getting Started with Winnovative PDF Next in Python](docs-samples/getting-started-in-python) | 13 |
 | [HTML to Image Converter Overview](docs-samples/html-to-image-converter-overview) | 1 |
 | [HTML To PDF Converter Options](docs-samples/html-to-pdf-converter-options) | 2 |
 | [HTML to PDF Converter Overview](docs-samples/html-to-pdf-converter-overview) | 1 |
@@ -226,18 +233,23 @@ A solution contains four projects of its platform: the quickstarts, the ASP.NET 
 | [Install the Winnovative PDF Next Self-hosted Service on macOS](docs-samples/install-the-service-on-macos) | 7 |
 | [Install the Winnovative PDF Next Self-hosted Service on Windows](docs-samples/install-the-service-on-windows) | 8 |
 | [Licensing for Winnovative PDF Next](docs-samples/licensing-for-winnovative-pdf-next) | 1 |
-| [Merge PDF Documents](docs-samples/merge-pdf-documents) | 4 |
+| [List, Extract and Remove Attached Files of Existing PDF](docs-samples/list-extract-and-remove-embedded-files) | 3 |
+| [Merge PDF Documents](docs-samples/merge-pdf-documents) | 5 |
 | [Migrate HTML to PDF Page Setup and Headers from Winnovative Classic](docs-samples/migrate-html-to-pdf-from-classic) | 15 |
+| [Print PDF Documents](docs-samples/print-pdf-documents) | 6 |
 | [Publish Winnovative PDF Next ASP.NET Demo to Docker on Linux](docs-samples/publish-to-docker-on-linux) | 14 |
 | [Publish Winnovative PDF Next ASP.NET Demo to Docker on Windows](docs-samples/publish-to-docker-on-windows) | 9 |
+| [Read the Digital Signatures of Existing PDF](docs-samples/read-digital-signatures-of-pdf) | 2 |
+| [Read, Update and Remove Annotations in Existing PDF](docs-samples/read-update-and-remove-annotations-in-pdf) | 4 |
 | [Redact Areas and Pages of PDF](docs-samples/redact-areas-and-pages-in-pdf) | 3 |
-| [Redact Text and Personal Data in PDF](docs-samples/redact-text-and-personal-data-in-pdf) | 4 |
+| [Redact Text and Personal Data in PDF](docs-samples/redact-text-and-personal-data-in-pdf) | 5 |
+| [Reduce the File Size of PDF Documents](docs-samples/reduce-pdf-file-size) | 2 |
 | [Repeat HTML Table Header and Footer in PDF Pages](docs-samples/repeat-html-table-header-and-footer-in-pdf) | 2 |
 | [Retrieve HTML Element Positions in PDF](docs-samples/retrieve-html-element-positions-in-pdf) | 2 |
 | [Retrieve HTML to PDF Conversion Information](docs-samples/retrieve-html-to-pdf-conversion-information) | 2 |
 | [Run the Winnovative PDF Next Self-hosted Service with Docker](docs-samples/run-the-service-with-docker) | 4 |
 | [Search for Text in PDF](docs-samples/search-for-text-in-pdf) | 18 |
-| [Select Conversion Triggering Mode](docs-samples/select-conversion-triggering-mode) | 3 |
+| [Select Conversion Triggering Mode](docs-samples/select-conversion-triggering-mode) | 6 |
 | [Select HTML Elements to Convert to Image](docs-samples/select-html-elements-to-convert-to-image) | 1 |
 | [Select HTML Elements to Convert to PDF](docs-samples/select-html-elements-to-convert-to-pdf) | 1 |
 | [Select HTML Elements to Exclude from Image](docs-samples/select-html-elements-to-exclude-from-image) | 1 |
@@ -245,8 +257,9 @@ A solution contains four projects of its platform: the quickstarts, the ASP.NET 
 | [Select Media Type for Screen or Print](docs-samples/select-media-type-for-screen-or-print) | 2 |
 | [Set PDF Viewer Preferences for the Generated PDF Document](docs-samples/set-pdf-viewer-preferences) | 3 |
 | [Set Permissions and Password of the Generated PDF Document](docs-samples/set-pdf-permissions-and-password) | 2 |
+| [Set the Page Boxes of Existing PDF](docs-samples/set-page-boxes-of-existing-pdf) | 3 |
 | [Settings of the Winnovative PDF Next Self-hosted Service](docs-samples/service-settings) | 4 |
-| [Split PDF Documents](docs-samples/split-pdf-documents) | 3 |
+| [Split PDF Documents](docs-samples/split-pdf-documents) | 4 |
 | [Use the Code Samples of the Documentation in Java, Python, Node.js, PHP and Go](docs-samples/use-the-code-samples-in-other-languages) | 6 |
 | [Using Winnovative PDF Next for .NET in Amazon ECS on AWS Fargate](docs-samples/publish-to-amazon-ecs) | 9 |
 | [Using Winnovative PDF Next for .NET in AWS Elastic Beanstalk on Linux](docs-samples/publish-to-aws-elastic-beanstalk-linux) | 4 |
@@ -257,9 +270,9 @@ A solution contains four projects of its platform: the quickstarts, the ASP.NET 
 | [Using Winnovative PDF Next for .NET in Google Cloud Run](docs-samples/publish-to-google-cloud-run) | 7 |
 | [Using Winnovative PDF Next for .NET in Kubernetes](docs-samples/publish-to-kubernetes) | 7 |
 | [Using Winnovative PDF Next for .NET on  Azure App Service for Linux](docs-samples/publish-to-azure-app-service-linux) | 5 |
-| [Winnovative PDF Next Client for .NET](docs-samples/winnovative-pdf-next-client-for-dotnet) | 2 |
-| [Winnovative PDF Next for .NET Overview](docs-samples/winnovative-pdf-next-user-guide) | 3 |
+| [Winnovative PDF Next Client for .NET](docs-samples/winnovative-pdf-next-client-for-dotnet) | 4 |
 | [Winnovative PDF Next for .NET Overview](docs-samples/winnovative-pdf-next-overview) | 3 |
+| [Winnovative PDF Next for .NET Overview](docs-samples/winnovative-pdf-next-user-guide) | 3 |
 
 ## Links
 

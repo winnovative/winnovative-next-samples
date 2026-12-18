@@ -8,5 +8,6 @@ Source topic: https://www.winnovative-software.com/help/winnovative-pdf-next-dot
 | --- | --- | --- |
 | `Sample1.cs` | Redact Texts | 9 |
 | `Sample2.cs` | Redact Personal Data | 10 |
-| `Sample3.cs` | Redaction Marks for a Review | 5 |
-| `Sample4.cs` | Code Sample - Redact Text and Personal Data | 222 |
+| `Sample3.cs` | Search Asynchronously | 7 |
+| `Sample4.cs` | Redaction Marks for a Review | 5 |
+| `Sample5.cs` | Code Sample - Redact Text and Personal Data | 222 |

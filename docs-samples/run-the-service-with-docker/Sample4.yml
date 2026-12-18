@@ -1,6 +1,6 @@
 services:
   winnovative:
-    image: winnovative/winnovative-next-service:21.1.0
+    image: winnovative/winnovative-next-service:21.4.1
     environment:
       WINNOVATIVE_LICENSE_KEY: your-license-key
 
