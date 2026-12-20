@@ -13,3 +13,53 @@ Source topic: https://www.winnovative-software.com/help/winnovative-pdf-next-dot
 | `Sample5.sh` | Install a Newer Version | 2 |
 | `Sample6.sh` | Uninstall the Service | 2 |
 | `Sample7.sh` | Several Services on One Machine | 4 |
+
+## Sample1.sh: Try the Service Without Installing It
+
+```bash
+./manage.sh run
+```
+
+## Sample2.sh: Install the Service to Start with the System
+
+```bash
+sudo ./manage.sh install --mode=server
+```
+
+## Sample3.sh: Install the Service for Your Account
+
+```bash
+./manage.sh install --mode=user
+```
+
+## Sample4.sh: Start, Stop and Check the Service
+
+```bash
+./manage.sh status
+./manage.sh stop
+./manage.sh start
+./manage.sh list
+```
+
+## Sample5.sh: Install a Newer Version
+
+```bash
+./manage.sh stop --all
+./manage.sh start --all
+```
+
+## Sample6.sh: Uninstall the Service
+
+```bash
+./manage.sh uninstall
+./manage.sh uninstall --purge
+```
+
+## Sample7.sh: Several Services on One Machine
+
+```bash
+sudo ./manage.sh install --mode=server --instance=reports --port=8461
+./manage.sh status --instance=reports
+sudo ./manage.sh stop --instance=reports
+sudo ./manage.sh uninstall --instance=reports
+```

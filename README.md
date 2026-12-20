@@ -132,6 +132,8 @@ A solution contains four projects of its platform: the quickstarts, the ASP.NET 
 
 ## The samples of the documentation
 
+In each topic folder, `README.md` contains the code of the samples, every sample under a heading with its file name and section.
+
 | Topic | Samples |
 |---|---|
 | [Access a HTML Page Using GET and POST HTTP Methods](docs-samples/access-html-pages-with-get-and-post) | 1 |
@@ -273,6 +275,10 @@ A solution contains four projects of its platform: the quickstarts, the ASP.NET 
 | [Winnovative PDF Next Client for .NET](docs-samples/winnovative-pdf-next-client-for-dotnet) | 4 |
 | [Winnovative PDF Next for .NET Overview](docs-samples/winnovative-pdf-next-overview) | 3 |
 | [Winnovative PDF Next for .NET Overview](docs-samples/winnovative-pdf-next-user-guide) | 3 |
+
+## From DinkToPdf without code changes
+
+The file `DinkToPdfAdapter.cs` in [`migration/dinktopdf`](migration/dinktopdf) gives a project written for DinkToPdf or Haukcode.WkHtmlToPdfDotNet the same class names on top of Winnovative PDF Next, so the project builds as it is and wkhtmltopdf is removed. A console sample and the table of settings are in the same folder.
 
 ## Links
 

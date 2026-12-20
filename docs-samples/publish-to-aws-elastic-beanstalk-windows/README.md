@@ -8,3 +8,29 @@ Source topic: https://www.winnovative-software.com/help/winnovative-pdf-next-dot
 | --- | --- | --- |
 | `Sample1.sh` | Publish and Package the Application | 1 |
 | `Sample2.json` | Publish and Package the Application | 15 |
+
+## Sample1.sh: Publish and Package the Application
+
+```bash
+dotnet publish -c Release -r win-x64 --self-contained false -o publish
+```
+
+## Sample2.json: Publish and Package the Application
+
+```json
+{
+  "manifestVersion": 1,
+  "deployments": {
+    "aspNetCoreWeb": [
+      {
+        "name": "winnovative-app",
+        "parameters": {
+          "appBundle": "site.zip",
+          "iisPath": "/",
+          "iisWebSite": "Default Web Site"
+        }
+      }
+    ]
+  }
+}
+```

@@ -5,7 +5,8 @@
   "folders": [
     "quickstarts",
     "docs-samples",
-    "service-clients"
+    "service-clients",
+    "migration"
   ],
   "excludeFolders": [
     "demo/AspNetDemo/wwwroot",
@@ -20,6 +21,7 @@
     "In Java, Python, Node.js, PHP and Go, Winnovative PDF Next is used through the Winnovative PDF Next Self-hosted Service and the library of the language; the class names are those of the .NET library, see the service-clients folder",
     "The packages for other languages: com.winnovative-software:winnovative-next-client (Maven), winnovative-next-client (PyPI), @winnovative/next-client (npm), winnovative/next-client (Composer), github.com/winnovative/winnovative-next-client-go/v21 (Go)",
     "The libraries for other languages and the .NET client (Winnovative.Pdf.Next.Client) take the address of the service once, through ServiceConnection; the license key is given to the service and does not appear in code",
-    "This library has the code that runs; the rules of the API, the migration guidance and the skills for coding assistants are in https://github.com/winnovative/winnovative-agent-skills"
+    "This library has the code that runs; the rules of the API, the migration guidance and the skills for coding assistants are in https://github.com/winnovative/winnovative-agent-skills",
+    "A project written for DinkToPdf or Haukcode.WkHtmlToPdfDotNet keeps its code on Winnovative PDF Next by adding the source file migration/dinktopdf/DinkToPdfAdapter.cs and removing the DinkToPdf package"
   ]
 }

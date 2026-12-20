@@ -7,3 +7,11 @@ Source topic: https://www.winnovative-software.com/help/winnovative-pdf-next-dot
 | File | Section | Lines |
 | --- | --- | --- |
 | `Sample1.cs` | Setting the Global License Key | 3 |
+
+## Sample1.cs: Setting the Global License Key
+
+```csharp
+// Set the license key received after purchase to use the converter in licensed mode.
+// Leave it unset to use the library in demo mode.
+Licensing.LicenseKey = "your-license-key";
+```
